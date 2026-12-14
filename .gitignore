@@ -1,0 +1,10 @@
+/target
+/dist/*.pdb
+/dist/*.ilk
+/dist/*.exp
+/dist/*.lib
+*.log
+*.tmp
+settings.json
+/dist/*.exe
+*.bak
